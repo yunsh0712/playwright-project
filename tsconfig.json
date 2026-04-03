@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    // 모듈 시스템 설정
+    "module": "ESNext",                 // Node.js 최신 ESM 방식 사용 (import/export 지원)
+    "moduleResolution": "node",       // 모듈 해석 방법: Node.js ESM 방식으로 파일 찾기
+
+    // JS/TS 출력 환경
+    "target": "ESNext",                   // 트랜스파일 후 JS 버전: 최신 ES 기능 사용
+
+    // 타입 체크 강화
+    "strict": true,                        // 모든 엄격 모드 활성화 (noImplicitAny 등)
+    "noUncheckedIndexedAccess": true,      // 객체/배열 접근 시 undefined 체크
+    "exactOptionalPropertyTypes": true,    // 옵셔널 속성의 타입을 정확히 체크
+
+    // JSX 지원
+    "jsx": "react-jsx",                    // React 17+ JSX 변환 사용 (new JSX transform)
+    
+    // 모듈 관련 옵션
+    "verbatimModuleSyntax": true,          // import/export 문법을 있는 그대로 유지
+    "isolatedModules": true,               // 각 파일을 독립적으로 트랜스파일 가능하도록 체크
+    "moduleDetection": "force",            // 모듈 탐지 강제 (모든 파일을 모듈로 인식)
+    "noUncheckedSideEffectImports": true,  // 부작용 없는 import만 허용 (tree-shaking 도움)
+
+    // 출력 파일 관련
+    "sourceMap": true,                     // JS 소스맵 생성 (디버깅 용)
+    "declaration": true,                   // .d.ts 타입 선언 파일 생성
+    "declarationMap": true,                // .d.ts 소스맵 생성 (디버깅/IDE용)
+
+    // 라이브러리 체크
+    "skipLibCheck": true                    // node_modules 내부 타입 체크 건너뛰기 (컴파일 속도 향상)
+  },
+  "include": ["tests/**/*.ts", "src/**/*.ts", "playwright.config.ts"]
+}
